@@ -2077,7 +2077,7 @@ terminal, use the package runner at the version the plugin pins:
 <!-- x-release-please-start-version -->
 
 ```bash
-npx -y acl-rea-agents@1.0.0 doctor --provider ghidra --json
+npx -y acl-rea-agents@1.0.1 doctor --provider ghidra --json
 ```
 
 <!-- x-release-please-end -->
@@ -2110,7 +2110,7 @@ therefore runs the published package instead of a local build:
   "mcpServers": {
     "acl-rea": {
       "command": "npx",
-      "args": ["-y", "acl-rea-agents@1.0.0", "mcp"]
+      "args": ["-y", "acl-rea-agents@1.0.1", "mcp"]
     }
   }
 }

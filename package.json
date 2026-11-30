@@ -1,7 +1,7 @@
 {
   "name": "acl-rea-agents",
   "mcpName": "io.github.Ashz05/acl-rea",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Reverse engineer anything from your terminal or agent with one CLI and MCP server.",
   "license": "MIT",
   "author": {

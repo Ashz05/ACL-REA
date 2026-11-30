@@ -1,6 +1,6 @@
 # Changelog
 
-## [1.0.0](https://github.com/Ashz05/ACL-REA/releases/tag/acl-rea-agents-1.0.0) (2026-11-26)
+## [1.0.1](https://github.com/Ashz05/ACL-REA/releases/tag/acl-rea-agents-1.0.1) (2026-11-27)
 
 ### Highlights
 
